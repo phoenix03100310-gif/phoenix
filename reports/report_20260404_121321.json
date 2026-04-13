@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-04-04 12:13:19",
+  "summary": {
+    "total_traffic": 500,
+    "normal": 350,
+    "anomaly": 150,
+    "anomaly_rate": 0.3
+  },
+  "attack_distribution": {
+    "ddos": 50,
+    "data_exfiltration": 25,
+    "port_scan": 50,
+    "brute_force": 25
+  },
+  "model_performance": {
+    "ensemble": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "isolation_forest": {
+      "accuracy": 0.938,
+      "precision": 0.9047619047619048,
+      "recall": 0.8866666666666667,
+      "f1_score": 0.8956228956228958
+    },
+    "random_forest": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "xgboost": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "autoencoder": {
+      "accuracy": 0.962,
+      "precision": 0.8875739644970414,
+      "recall": 1.0,
+      "f1_score": 0.9404388714733541
+    }
+  },
+  "total_alerts": 150,
+  "critical_alerts": 75
+}
